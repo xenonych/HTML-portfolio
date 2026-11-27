@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #131313;
+    font-family: 'Montserrat';font-size: 22px;
+}
+
+.container {
+    max-width: 55%;
+    margin: auto;
+    background: rgb(32, 32, 32);
+    min-height: 100vh;
+    box-shadow:  6px 14px 28px #000000,
+       inset 2px 2px 2px rgba(80, 80, 80, 0.1),
+       inset -2px -2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Меню */
+
+nav {
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 40px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin-left: 15px;
+}
+
+/* Главный блок */
+
+header {
+    background: linear-gradient(45deg,
+ #131313 20%,
+ #494949 20% 40%,
+ #5e5e5e 40%, 60%,
+ #4b4b4b 60%, 80%,
+ #2e2e2e 80%);
+    box-shadow:  6px 14px 28px #131313,
+       inset 2px 2px 2px rgba(59, 59, 59, 0.1),
+       inset -2px -2px 4px rgba(0, 0, 0, 0.15);
+    padding: 5%;  
+    color: rgb(255, 255, 255);
+    padding: 50px 45px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    border-radius: 0 0 30px 0;
+}
+
+header img {
+    width: 550px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aaa;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 15px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+/* Портфолио */
+
+.portfolio {
+    padding: 30px 40px;
+    text-align: center;
+    color: white;
+}
+
+.portfolio h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.project {
+    margin-bottom: 25px;
+}
+
+.project img {
+    width: 70%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.project a {
+    display: block;
+    color: white;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+}
+.menu > a:hover {
+    text-shadow: 1px 1px 2px white;
+  }
+  .button:hover {
+    box-shadow: 2px 2px 8px #1c1c1c,
+    -2px -2px 8px #303030,
+    inset 2px 2px 2px rgba(255, 255, 255, .075),
+    inset 2px 2px 4px rgba(0, 0, 0, .15);
+  }
+@media (max-width: 500px) {
+    header {
+        padding: 20px;
+        gap: 15px;
+        font-size: 12px;
+    }
+
+    .button {
+        width: 60%;
+        font-size: small
+        padding: 10px;
+    }
+    header img {
+        width: 45%;
+        height: 140px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .portfolio {
+        padding: 25px 20px;
+    }
+
+}

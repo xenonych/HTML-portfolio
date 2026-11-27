@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моё портфолио</title>
+    <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <nav class="animate__animated animate__fadeInDown">
+        <div class="logo">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <div class="menu">
+            <a href="#home">Главная</a>
+            <a href="#portfolio">Портфолио</a>
+            <a href="#contacts">Контакты</a>
+        </div>
+    </nav>
+
+    <header id="home">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500" alt="Рабочее место" class="animate__animated animate__fadeInLeft">
+
+        <div>
+            <h1>Головань<br>Денис</h1>
+            <p>фрилансер, веб-разработчик,<br>создание сайтов</p>
+            <a href="#portfolio" class="button">Портфолио</a>
+        </div>
+    </header>
+
+    <section class="portfolio" id="portfolio" data-animate>
+        <h2>Портфолио</h2>
+
+        <div class="project" data-animate>
+            <img src="1.png" alt="Портфолио">
+            <a href="https://xenonych.github.io/portfolio-site/">Сайт-портфолио по практике</a>
+        </div>
+
+        <h2>Streamlit</h2>
+
+        <div class="project" data-animate>
+            <img src="2.png" alt="Портфолио">
+            <a href="https://xenonych.github.io/portfolio-site/">Сайт на Streamlit</a>
+        </div>
+
+
+    </section>
+
+    <footer id="contacts" data-animate>
+        <p>Контакты: example@mail.com</p>
+    </footer>
+
+</div>
+<script>
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
