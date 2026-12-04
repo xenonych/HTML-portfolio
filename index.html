@@ -31,6 +31,8 @@
 
         <div>
             <h1>Головань<br>Денис</h1>
+            <h2>Текущее время:</h2>
+            <samp id="time1"></samp>
             <p>фрилансер, веб-разработчик,<br>создание сайтов</p>
             <a href="#portfolio" class="button">Портфолио</a>
         </div>
@@ -59,18 +61,7 @@
     </footer>
 
 </div>
-<script>
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('animate__animated', 'animate__fadeInUp');
-            observer.unobserve(entry.target);
-        }
-    });
-}, { threshold: 0.1 });
-
-document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
-</script>
-
+<script  src="scroll.js"></script>
+<script  src="tic.js"></script>
 </body>
 </html>
